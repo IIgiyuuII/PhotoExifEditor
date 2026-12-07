@@ -1,0 +1,32 @@
+﻿# Gradle / build outputs
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration (machine-specific SDK path)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Signing material and secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Generated artifacts and logs
+*.apk
+*.aab
+*.hprof
+*.log

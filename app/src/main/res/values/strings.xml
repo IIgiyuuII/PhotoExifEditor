@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Редактор фотографий</string>
+    <string name="pick_image">Выбрать фото</string>
+    <string name="edit_tags">Редактировать теги</string>
+    <string name="no_image">Изображение не выбрано</string>
+    <string name="edit_title">Редактор тегов</string>
+    <string name="hint_date">Дата создания (гггг:мм:дд чч:мм:сс)</string>
+    <string name="hint_lat">Широта (−90 … 90)</string>
+    <string name="hint_lon">Долгота (−180 … 180)</string>
+    <string name="hint_make">Устройство (Make)</string>
+    <string name="hint_model">Модель устройства (Model)</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="err_date">Неверная дата. Формат: 2024:05:17 14:30:00</string>
+    <string name="err_lat">Широта должна быть числом от −90 до 90</string>
+    <string name="err_lon">Долгота должна быть числом от −180 до 180</string>
+    <string name="err_gps_pair">Заполните и широту, и долготу (или оставьте обе пустыми)</string>
+    <string name="err_save">Не удалось сохранить: %1$s</string>
+    <string name="err_read">Не удалось прочитать изображение</string>
+    <string name="saved">Теги сохранены</string>
+    <string name="write_denied">Нет разрешения на изменение файла</string>
+    <string name="exif_header">Exif-теги</string>
+    <string name="tag_date">Дата создания</string>
+    <string name="tag_lat">Широта</string>
+    <string name="tag_lon">Долгота</string>
+    <string name="tag_make">Устройство</string>
+    <string name="tag_model">Модель</string>
+    <string name="empty_value">—</string>
+    <string name="err_format_unsupported">Редактирование тегов поддерживается только для JPEG, PNG и WebP (HEIC/HEIF — только просмотр)</string>
+    <string name="err_no_gallery">Не найдено приложение для выбора изображений</string>
+</resources>
